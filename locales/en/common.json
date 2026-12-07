@@ -1,1 +1,262 @@
-{"cameras":{"backyard":"Backyard","frontYard":"Front Yard","garage":"Garage","live":"Live","offline":"Offline","title":"Cameras"},"deviceNames":{"ac":"Bedroom AC","dishwasher":"Dishwasher","fridge":"Fridge","kitchenLights":"Kitchen Lights","thermostat":"Hallway Thermostat","tv":"Living Room TV","washer":"Washing Machine"},"devices":{"brightness":"Brightness","cycle":"Cycle progress","noResults":"No devices match your search.","noRoomResults":"No devices in this room yet.","off":"Off","on":"On","power":"Power draw","temperature":"Temperature","title":"Devices"},"energy":{"comparisonTitle":"Today vs yesterday","hourlyTitle":"Hourly usage","kwh":"kWh used today","low":"Low","peak":"Peak","title":"Energy Usage","today":"Today","totalLabel":"Total usage right now","yesterday":"Yesterday"},"footer":{"demo":"Demo data — all values are simulated for demonstration.","tagline":"Hovira keeps your home comfortable, safe and efficient."},"header":{"language":"عربي","languageLabel":"Switch language","searchLabel":"Search devices","searchPlaceholder":"Ask Hovira…","subtitle":"Everything at home, in one place","title":"My House"},"locks":{"backDoor":"Back Door","frontDoor":"Front Door","garage":"Garage","locked":"Locked","title":"Locks","unlocked":"Unlocked"},"rooms":{"all":"All rooms","bathroom":"Bathroom","bedroom":"Bedroom","kitchen":"Kitchen","living":"Living Room","title":"Rooms"},"weather":{"condition":"Sunny","feelsLike":"Feels like","forecastTitle":"4-day forecast","high":"High","humidity":"Humidity","low":"Low","title":"Weather","wind":"Wind"}}
+{
+  "nav": {
+    "product": "What it controls",
+    "features": "How it is wired",
+    "how": "Installation",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Book a survey",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Lighting · climate · blinds · locks",
+    "title": "A smart home that works when the internet does not",
+    "subtitle": "Every circuit keeps its wall switch and every scene runs on a controller in the flat, not in a data centre. When the router drops, the lights still work and the locks still lock. Installed in one afternoon.",
+    "proof": "Local control · wall switches kept · one-afternoon install",
+    "trust": "310 homes wired since 2020",
+    "photoAlt": "A warm living room with hidden lighting",
+    "caption": "Living room, four scenes on one switch"
+  },
+  "panel": {
+    "label": "In the app",
+    "note": "Everything in the app also works from a wall switch, without the app.",
+    "items": [
+      {
+        "name": "Lighting",
+        "meta": "18 circuits · dimmable · warm to cool",
+        "value": "18"
+      },
+      {
+        "name": "Climate",
+        "meta": "3 AC zones · schedules by room",
+        "value": "3 zones"
+      },
+      {
+        "name": "Blinds",
+        "meta": "6 motors · sunrise and sunset",
+        "value": "6"
+      },
+      {
+        "name": "Lock",
+        "meta": "Front door · keypad · 6 codes",
+        "value": "1"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "0",
+        "label": "functions that need the cloud to work"
+      },
+      {
+        "value": "1",
+        "label": "afternoon to install a flat"
+      },
+      {
+        "value": "18",
+        "label": "lighting circuits in a typical flat"
+      },
+      {
+        "value": "310",
+        "label": "homes wired since 2020"
+      }
+    ],
+    "note": "The controller sits in the flat and keeps running if the internet goes."
+  },
+  "problem": {
+    "eyebrow": "Why Hovira",
+    "title": "Smart homes that stop working with the wifi",
+    "text": "A house full of cloud-only bulbs means a router reboot leaves you standing in the dark, and a subscription decides whether your own lights turn on.",
+    "items": [
+      {
+        "title": "Local first",
+        "text": "Scenes, schedules and switches run on a controller in the flat. The app is a remote, not the brain."
+      },
+      {
+        "title": "Wall switches stay",
+        "text": "We never remove a switch. Guests and children use the wall, and so do you when your phone is dead."
+      },
+      {
+        "title": "No subscription",
+        "text": "One install price, and the system works the same in year five with no monthly fee."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "How it is wired",
+    "title": "What goes where",
+    "items": [
+      {
+        "title": "Lighting",
+        "text": "Dimmers behind the existing switches, so the wall plate stays and the circuit dims."
+      },
+      {
+        "title": "Climate",
+        "text": "IR control for split units and a wired thermostat for central, with per-room schedules."
+      },
+      {
+        "title": "Blinds",
+        "text": "Motors inside the existing rail where possible, with sunrise, sunset and heat rules."
+      },
+      {
+        "title": "Locks",
+        "text": "A keypad on the front door with one-time codes for guests and a log of every open."
+      },
+      {
+        "title": "Sensors",
+        "text": "Motion in the corridor, door contact on the balcony, water sensor under the sink."
+      },
+      {
+        "title": "The controller",
+        "text": "A small box in the utility cupboard, on the wired network, with a battery backup."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Installation",
+    "title": "One afternoon",
+    "items": [
+      {
+        "title": "Survey, an hour",
+        "text": "We count circuits, check the consumer unit and the router, and write the quote on the spot."
+      },
+      {
+        "title": "Install, one afternoon",
+        "text": "Two people, dust sheets, and the power is off for about forty minutes in total."
+      },
+      {
+        "title": "Set the scenes with you",
+        "text": "Four scenes, named the way you name them, and one page of instructions left on the counter."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Owners",
+    "title": "What owners say",
+    "items": [
+      {
+        "quote": "The router died for a day and the house behaved exactly the same. That was the whole reason I picked them over the cheaper cloud kit.",
+        "name": "Sherif Lotfy",
+        "role": "New Cairo, 2024",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "They kept every wall switch. My mother visits and uses the house without a phone, which no other installer offered.",
+        "name": "Nourhan Adel",
+        "role": "Sheikh Zayed",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per flat, per system",
+    "subtitle": "Installation included, no monthly fee, and the controller is yours.",
+    "monthly": "One-off",
+    "yearly": "Per room",
+    "yearlyNote": "Larger flats",
+    "note": "Prices in EGP, installation included.",
+    "popular": "Most flats",
+    "tiers": [
+      {
+        "name": "Lighting only",
+        "desc": "Up to 12 circuits",
+        "priceMonthly": "EGP 38,000",
+        "priceYearly": "EGP 3,100",
+        "period": "one flat",
+        "features": [
+          "12 dimmable circuits",
+          "Wall switches kept",
+          "Four scenes",
+          "Local controller"
+        ],
+        "cta": "Book a survey"
+      },
+      {
+        "name": "Lighting + climate",
+        "desc": "12 circuits, 3 AC zones",
+        "priceMonthly": "EGP 62,000",
+        "priceYearly": "EGP 5,100",
+        "period": "one flat",
+        "features": [
+          "Everything in lighting",
+          "3 AC zones",
+          "Per-room schedules",
+          "Motion sensors"
+        ],
+        "cta": "Book a survey"
+      },
+      {
+        "name": "Whole flat",
+        "desc": "Lighting, climate, blinds, lock",
+        "priceMonthly": "EGP 96,000",
+        "priceYearly": "EGP 8,000",
+        "period": "one flat",
+        "features": [
+          "Everything in climate",
+          "Six blind motors",
+          "Keypad lock",
+          "Water and door sensors"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before the survey",
+    "items": [
+      {
+        "q": "Does it work without internet?",
+        "a": "Yes. Scenes, schedules and switches run on the local controller. The app needs the network, the house does not."
+      },
+      {
+        "q": "Will my walls be opened?",
+        "a": "Rarely. Dimmers go behind existing switches, and blinds are motorised inside the existing rail where the rail allows."
+      },
+      {
+        "q": "What happens if you close?",
+        "a": "The controller is open protocol and yours. Any installer who knows Zigbee and Home Assistant can take it over."
+      }
+    ]
+  },
+  "final": {
+    "title": "Book a survey",
+    "text": "An hour to count circuits and write the quote, then one afternoon to install.",
+    "cta": "Book a survey",
+    "note": "No subscription · Wall switches kept · Local control",
+    "photoAlt": "A hallway with warm lighting at night"
+  },
+  "form": {
+    "label": "Phone or email",
+    "placeholder": "you@example.com",
+    "button": "Book a survey",
+    "errorRequired": "Enter a phone or email so we can book the survey.",
+    "errorEmail": "That does not look right. Check it and try again.",
+    "success": "Thanks. We will call to book the survey today.",
+    "privacyNote": "We use your contact only for the survey."
+  },
+  "footer": {
+    "tagline": "Smart home wiring that keeps the wall switches and runs without the internet.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Hovira keeps your address and install records only.",
+    "termsText": "This is a demo terms notice. Installations carry a two-year workmanship warranty and the controller is yours to keep."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and your survey request.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample flat",
+    "backTop": "Back to top"
+  }
+}
